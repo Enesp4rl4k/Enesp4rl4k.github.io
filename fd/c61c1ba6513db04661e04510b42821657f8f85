@@ -1,0 +1,21 @@
+css/site.css
+  s_69f9229f07c3d5::t_a5860177c4f09b 1-767
+index.html
+  s_69f9229f07c3d5::t_07a58044869c2e 1-287
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "fdc61c1ba6513db04661e04510b42821657f8f85",
+  "prompts": {},
+  "sessions": {
+    "s_69f9229f07c3d5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d94ea5d5-08e5-4a83-9757-cc3c94f8dcc3",
+        "model": "default"
+      },
+      "human_author": "Enes Parlak <eparlak996@gmail.com>"
+    }
+  }
+}
