@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Enes Parlak — MIS student building AI agents, Chrome extensions, MCP servers, and .NET systems.">
+    <meta property="og:title" content="Enes Parlak | Software Engineer">
+    <meta property="og:description" content="AI agents, Chrome extensions, MCP servers, and .NET systems.">
+    <meta property="og:type" content="website">
+    <title>Enes Parlak | Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+    <canvas id="matrix-canvas"></canvas>
+
+    <header class="hero-section">
+        <div class="container">
+            <p class="hero-pretitle">MIS STUDENT &amp; SOFTWARE ENGINEER</p>
+            <h1 class="hero-main-title">Building <span id="typewriter"></span></h1>
+            <p class="hero-desc">AI agents, Chrome extensions, MCP servers, and .NET systems — from cadastral intelligence to marketplace automation.</p>
+
+            <div class="hero-btns">
+                <a href="#projects" class="btn-neon">View Projects</a>
+                <a href="https://github.com/Enesp4rl4k" target="_blank" rel="noopener" class="btn-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+
+            <div class="github-stats glass-card">
+                <div class="stat-item">
+                    <i class="fas fa-code-branch"></i>
+                    <span id="repo-count">0</span>
+                    <p>Repositories</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-project-diagram"></i>
+                    <span id="projects-count">20+</span>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-chart-line" style="color: #2ea44f;"></i>
+                    <span id="contrib-count">0</span>
+                    <p>Contributions (Year)</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="about">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <div class="glass-card glow-on-hover" style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <span class="badge">MIS Student at EMU</span>
+                <p style="margin-top: 15px; color: var(--text-gray);">
+                    I build end-to-end products across <strong>TypeScript</strong>, <strong>Python</strong>, and <strong>.NET</strong> —
+                    Chrome extensions for cadastral intelligence, AI agents for marketplace listings, MCP servers for finance tooling,
+                    and quant systems for live trading workflows. Clean architecture, practical delivery.
+                </p>
+            </div>
+        </section>
+
+        <section id="expertise">
+            <h2 class="section-title">Technical <span>Expertise</span></h2>
+            <div class="work-grid">
+                <div class="glass-card glow-on-hover h-100">
+                    <i class="fas fa-robot"></i>
+                    <h3>AI Agents &amp; MCP</h3>
+                    <p style="color: var(--text-gray);">LLM pipelines, agent kernels, and Model Context Protocol servers for real workflows.</p>
+                </div>
+                <div class="glass-card glow-on-hover h-100">
+                    <i class="fas fa-puzzle-piece"></i>
+                    <h3>Browser Extensions</h3>
+                    <p style="color: var(--text-gray);">Chrome MV3 apps with maps, WMS layers, and live data from public GIS APIs.</p>
+                </div>
+                <div class="glass-card glow-on-hover h-100">
+                    <i class="fas fa-server"></i>
+                    <h3>.NET &amp; Full-Stack</h3>
+                    <p style="color: var(--text-gray);">ASP.NET Core APIs, React/Vite frontends, and production-ready service design.</p>
+                </div>
+            </div>
+
+            <div class="tech-stack-wrapper">
+                <p style="color: var(--text-gray); margin-bottom: 20px;">Technologies &amp; Tools</p>
+                <div class="tech-icons">
+                    <i class="fab fa-js" title="TypeScript / JavaScript"></i>
+                    <i class="fab fa-react" title="React"></i>
+                    <i class="fab fa-python" title="Python"></i>
+                    <i class="fab fa-microsoft" title=".NET / C#"></i>
+                    <i class="fab fa-chrome" title="Chrome Extensions"></i>
+                    <i class="fas fa-database" title="PostgreSQL / SQL"></i>
+                    <i class="fab fa-docker" title="Docker"></i>
+                    <i class="fab fa-git-alt" title="Git"></i>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+            <div class="projects-grid">
+                <div class="project-card glow-on-hover">
+                    <div class="project-icon-header"><i class="fas fa-map-location-dot"></i></div>
+                    <div class="project-info">
+                        <span class="badge">Chrome Extension</span>
+                        <h3>Cadastrum</h3>
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">Land &amp; cadastral intelligence extension — TKGM parcels, TUCBS/CDP layers, risk signals, and pricing analysis.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Enesp4rl4k/cadastrum" target="_blank" rel="noopener" class="btn-view-code"><i class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glow-on-hover">
+                    <div class="project-icon-header"><i class="fas fa-store"></i></div>
+                    <div class="project-info">
+                        <span class="badge">AI Agent</span>
+                        <h3>Savillex AI</h3>
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">Marketplace listing agent — taxonomy sync, LLM content pipeline, and connector adapters for e-commerce channels.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Enesp4rl4k/savillex-ai" target="_blank" rel="noopener" class="btn-view-code"><i class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glow-on-hover">
+                    <div class="project-icon-header"><i class="fas fa-chart-line"></i></div>
+                    <div class="project-info">
+                        <span class="badge">Quant / .NET</span>
+                        <h3>ThatsMyQuant</h3>
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">Quant trading platform with paper/live modes, strategy workers, and a dashboard for signal diagnostics.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Enesp4rl4k/ThatsMyQuant" target="_blank" rel="noopener" class="btn-view-code"><i class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glow-on-hover">
+                    <div class="project-icon-header"><i class="fas fa-coins"></i></div>
+                    <div class="project-info">
+                        <span class="badge">MCP Server</span>
+                        <h3>BIST Trader MCP</h3>
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">TR finance MCP for Claude — TCMB EVDS, BIST EOD, KAP, VIOP, options math, and charting recipes.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Enesp4rl4k/bist-trader-mcp" target="_blank" rel="noopener" class="btn-view-code"><i class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glow-on-hover">
+                    <div class="project-icon-header"><i class="fas fa-house-chimney"></i></div>
+                    <div class="project-info">
+                        <span class="badge">Full-Stack</span>
+                        <h3>EV Scan</h3>
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">Guided room photography to 3D home presentation — web viewer, mobile capture, and RoomPlan-style flows.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Enesp4rl4k/ev-scan" target="_blank" rel="noopener" class="btn-view-code"><i class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glow-on-hover">
+                    <div class="project-icon-header"><i class="fas fa-bolt"></i></div>
+                    <div class="project-info">
+                        <span class="badge">Computer Vision</span>
+                        <h3>HatScan</h3>
+                        <p style="color: var(--text-gray); font-size: 0.9rem;">Power-line and pole photo inspection MVP with OpenCV for field utility checks.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Enesp4rl4k/hatscan" target="_blank" rel="noopener" class="btn-view-code"><i class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="contact-container">
+                <div class="contact-card-space">
+                    <h2 style="font-size: 3rem;">Let's <span>Get In Touch.</span></h2>
+                    <p style="margin-top: 20px; color: var(--text-gray);">Open to internship and junior software engineering roles.</p>
+                    <div style="display: flex; flex-direction: column; gap: 15px; margin-top: 30px;">
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <i class="fas fa-envelope" style="color: var(--accent-blue); width: 25px;"></i>
+                            <a href="mailto:eparlak996@gmail.com" class="contact-link">eparlak996@gmail.com</a>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <i class="fab fa-github" style="color: var(--accent-purple); width: 25px;"></i>
+                            <a href="https://github.com/Enesp4rl4k" target="_blank" rel="noopener" class="contact-link">github.com/Enesp4rl4k</a>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <i class="fab fa-linkedin" style="color: #0077b5; width: 25px;"></i>
+                            <a href="https://www.linkedin.com/in/enes-parlak-032a33232/" target="_blank" rel="noopener" class="contact-link">linkedin.com/in/enes-parlak</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="sphere glow-on-hover"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
+    <script>
+        const username = 'Enesp4rl4k';
+        const currentYear = new Date().getFullYear();
+
+        fetch(`https://api.github.com/users/${username}`)
+            .then(res => res.json())
+            .then(data => {
+                if (data.public_repos) document.getElementById('repo-count').innerText = data.public_repos;
+            })
+            .catch(() => {});
+
+        fetch(`https://github-contributions-api.jogruber.de/v4/${username}`)
+            .then(res => res.json())
+            .then(data => {
+                const yearData = data.total[currentYear];
+                if (yearData) {
+                    document.getElementById('contrib-count').innerText = yearData;
+                    document.querySelector('#contrib-count + p').innerText = `Contributions (${currentYear})`;
+                }
+            })
+            .catch(() => {});
+
+        const textElement = document.getElementById('typewriter');
+        const words = ["AI Agents.", "Extensions.", "MCP Servers.", "Systems."];
+        let wordIndex = 0, charIndex = 0, isDeleting = false;
+
+        function type() {
+            const currentWord = words[wordIndex];
+            textElement.textContent = isDeleting
+                ? currentWord.substring(0, charIndex - 1)
+                : currentWord.substring(0, charIndex + 1);
+            charIndex = isDeleting ? charIndex - 1 : charIndex + 1;
+            let typeSpeed = isDeleting ? 100 : 200;
+            if (!isDeleting && charIndex === currentWord.length) { isDeleting = true; typeSpeed = 2000; }
+            else if (isDeleting && charIndex === 0) { isDeleting = false; wordIndex = (wordIndex + 1) % words.length; typeSpeed = 500; }
+            setTimeout(type, typeSpeed);
+        }
+        type();
+
+        if (typeof ScrollReveal !== 'undefined') {
+            const sr = ScrollReveal({ origin: 'bottom', distance: '50px', duration: 1000, delay: 200 });
+            sr.reveal('.hero-section, .section-title, .glass-card, .project-card, .contact-card-space', { interval: 150 });
+            sr.reveal('.tech-icons i', { interval: 100, origin: 'bottom' });
+        }
+
+        console.log("%cAh, a fellow developer! \uD83D\uDC7E\nhttps://github.com/Enesp4rl4k", "color: #00d4ff; font-size: 16px; font-weight: bold; padding: 10px; border: 2px solid #7000ff; border-radius: 5px;");
+
+        const konamiCode = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
+        let konamiIndex = 0;
+        document.addEventListener('keydown', function (e) {
+            if (e.key === konamiCode[konamiIndex]) {
+                konamiIndex++;
+                if (konamiIndex === konamiCode.length) {
+                    activateMatrixMode();
+                    konamiIndex = 0;
+                }
+            } else {
+                konamiIndex = 0;
+            }
+        });
+
+        function activateMatrixMode() {
+            document.body.classList.add('matrix-mode');
+            const canvas = document.getElementById('matrix-canvas');
+            const ctx = canvas.getContext('2d');
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            const chars = 'アァカサタナハマヤャラワガザダバパイィキシチニヒミリヰギジヂビピウゥクスツヌフムユュルグズブヅプエェケセテネヘメレゲゼデベペオォコソトノホモヨョロゴゾドボポヴッンABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+            const fontSize = 16;
+            const columns = canvas.width / fontSize;
+            const drops = Array.from({ length: columns }).fill(1);
+            setInterval(function () {
+                ctx.fillStyle = 'rgba(0, 0, 0, 0.05)';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+                ctx.fillStyle = '#0F0';
+                ctx.font = fontSize + 'px monospace';
+                for (let i = 0; i < drops.length; i++) {
+                    ctx.fillText(chars.charAt(Math.floor(Math.random() * chars.length)), i * fontSize, drops[i] * fontSize);
+                    if (drops[i] * fontSize > canvas.height && Math.random() > 0.977) drops[i] = 0;
+                    drops[i]++;
+                }
+            }, 33);
+        }
+    </script>
+</body>
+</html>
